@@ -5,7 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Turning+ideas+into+mobile+apps+%F0%9F%93%B1;Flutter+%E2%80%A2+Dart+%E2%80%A2+Python;Currently+exploring+AI+%F0%9F%A4%96" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&repeat=false&lines=Flutter+%E2%80%A2+Dart+%E2%80%A2+Python" alt="Typing SVG" />
 </div>
 
 <br/>
