@@ -5,50 +5,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&repeat=false&lines=Flutter+%E2%80%A2+Dart+%E2%80%A2+Python" alt="Typing SVG" />
-</div>
-
-<br/>
-
-<table align="center">
-<tr>
-<td width="55%" valign="top">
-
-### 👋 About me
-
-- 🎓 Student at **JIHC**, Taraz
-- 📱 Building cross-platform apps with **Flutter**
-- 🐍 Writing scripts & tools in **Python**
-- 🌱 Now learning: **AI integration in mobile apps**
-- 🎯 Goal for 2027: publish my first app on **Google Play**
-
-</td>
-<td width="45%" valign="top">
-
-### 🧰 Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,firebase,figma,postman,linux&perline=4" alt="Tools" />
-
-</td>
-</tr>
-</table>
-
-## 🚀 Featured Projects
-
-<div align="center">
-  <a href="https://github.com/diasn-jihc/Service-book-Restaurant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Service-book-Restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
-  <a href="https://github.com/diasn-jihc/Expense-Calculator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Expense-Calculator&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
-  <a href="https://github.com/diasn-jihc/Calendar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Calendar&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
-  <a href="https://github.com/diasn-jihc/Stepik-course-tasks"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Stepik-course-tasks&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
-</div>
-
-## 📊 Stats
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=diasn-jihc&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diasn-jihc&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=diasn-jihc&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=3B82F6&currStreakLabel=3B82F6" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Turning+ideas+into+mobile+apps+%F0%9F%93%B1;Flutter+%E2%80%A2+Dart+%E2%80%A2+Python;Currently+exploring+AI+%F0%9F%A4%96" alt="Typing SVG" />
 </div>
 
 <br/>
