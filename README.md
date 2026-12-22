@@ -5,87 +5,57 @@
 </div>
 
 <div align="center">
-
-<a href="https://github.com/diasn-jihc">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=650&lines=Hi!+I'm+Dias+%F0%9F%91%8B;Flutter+%26+Mobile+Developer+%F0%9F%93%B1;Python+Enthusiast+%F0%9F%90%8D;Learning+AI+%F0%9F%A4%96;Building+apps+from+Taraz%2C+Kazakhstan+%F0%9F%87%B0%F0%9F%87%BF" alt="Typing SVG" />
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=diasn-jihc&style=for-the-badge&color=3B82F6&label=PROFILE+VIEWS" alt="Profile views" />
-<a href="https://github.com/diasn-jihc?tab=followers"><img src="https://img.shields.io/github/followers/diasn-jihc?style=for-the-badge&color=8B5CF6&label=FOLLOWERS&logo=github" alt="Followers" /></a>
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Turning+ideas+into+mobile+apps+%F0%9F%93%B1;Flutter+%E2%80%A2+Dart+%E2%80%A2+Python;Currently+exploring+AI+%F0%9F%A4%96" alt="Typing SVG" />
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
+<br/>
 
-## 🧑‍💻 About me
+<table align="center">
+<tr>
+<td width="55%" valign="top">
 
-```dart
-class Dias {
-  final String location  = "Taraz, Kazakhstan 🇰🇿";
-  final String role      = "Student & Mobile Developer";
-  final List<String> mainStack         = ["Flutter", "Dart", "Python"];
-  final List<String> currentlyLearning = ["Flutter", "Dart", "AI"];
-  final String motto     = "Dream. Code. Build. Repeat. 🔁";
-}
-```
+### 👋 About me
 
-## 🛠 Tech Stack
+- 🎓 Student at **JIHC**, Taraz
+- 📱 Building cross-platform apps with **Flutter**
+- 🐍 Writing scripts & tools in **Python**
+- 🌱 Now learning: **AI integration in mobile apps**
+- 🎯 Goal for 2027: publish my first app on **Google Play**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,python,html,css,js,c,cpp,react,firebase,git,github,vscode,androidstudio,figma&perline=8" alt="Tech stack" />
-</p>
+</td>
+<td width="45%" valign="top">
 
-## 🚀 Projects
+### 🧰 Tools
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🍽 <a href="https://github.com/diasn-jihc/Service-book-Restaurant">Service-book-Restaurant</a></h3>
-      <p>Mobile app for restaurant table booking and service.</p>
-      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>💰 <a href="https://github.com/diasn-jihc/Expense-Calculator">Expense-Calculator</a></h3>
-      <p>Web app for tracking and calculating personal expenses.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📅 <a href="https://github.com/diasn-jihc/Calendar">Calendar</a></h3>
-      <p>Interactive calendar web application.</p>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    </td>
-    <td width="50%" valign="top">
-      <h3>📚 <a href="https://github.com/diasn-jihc/Stepik-course-tasks">Stepik-course-tasks</a></h3>
-      <p>Solutions to programming tasks from Stepik courses.</p>
-      <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-    </td>
-  </tr>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,firebase,figma,postman,linux&perline=4" alt="Tools" />
+
+</td>
+</tr>
 </table>
 
-## 📊 GitHub Stats
+## 🚀 Featured Projects
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diasn-jihc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diasn-jihc&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=diasn-jihc&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+  <a href="https://github.com/diasn-jihc/Service-book-Restaurant"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Service-book-Restaurant&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
+  <a href="https://github.com/diasn-jihc/Expense-Calculator"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Expense-Calculator&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
+  <a href="https://github.com/diasn-jihc/Calendar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Calendar&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
+  <a href="https://github.com/diasn-jihc/Stepik-course-tasks"><img src="https://github-readme-stats.vercel.app/api/pin/?username=diasn-jihc&repo=Stepik-course-tasks&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" /></a>
 </div>
 
-## 🐍 Contribution Snake
+## 📊 Stats
+
+<div align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=diasn-jihc&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diasn-jihc&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3B82F6&icon_color=8B5CF6&text_color=C9D1D9" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=diasn-jihc&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=3B82F6&currStreakLabel=3B82F6" />
+</div>
+
+<br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diasn-jihc/diasn-jihc/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diasn-jihc/diasn-jihc/output/github-snake.svg" />
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/diasn-jihc/diasn-jihc/output/github-snake.svg" />
 </picture>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%" />
-
-<div align="center">
-  <i>⭐ Thanks for visiting! Feel free to reach out on Telegram or LinkedIn.</i>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:8B5CF6&height=110&section=footer" width="100%" />
